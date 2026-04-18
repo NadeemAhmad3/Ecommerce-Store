@@ -20,11 +20,6 @@ A **full-stack, production-ready e-commerce platform** built with the MERN stack
 
 ---
 
-## 📸 Project Showcase
-
-![E-Commerce Homepage](https://github.com/RishiBakshii/mern-ecommerce/blob/main/frontend/src/assets/images/front.png?raw=true)
-![E-Commerce Banner](https://github.com/RishiBakshii/mern-ecommerce/blob/main/frontend/src/assets/images/banner3.jpg?raw=true)
-
 ---
 
 ## ✨ Key Features
